@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ExpenseManagement.API/ExpenseManagement.API.csproj" />
+  <Project Path="ExpenseManagement.Core/ExpenseManagement.Core.csproj" />
+  <Project Path="ExpenseManagement.Infrastructure/ExpenseManagement.Infrastructure.csproj" />
+</Solution>
